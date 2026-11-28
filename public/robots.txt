@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://faizamgua.com/sitemap.xml
+Sitemap: https://blueprinttobold.com/sitemap.xml

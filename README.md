@@ -1,4 +1,4 @@
-# Blueprint to B.O.L.D™ · faizamgua.com
+# Blueprint to B.O.L.D™ · blueprinttobold.com
 
 The website for Faiza Mgua and the B.O.L.D Framework™
 (Break the Frame · Own Your Story · Learn Out Loud · Design Your Next Move).
@@ -42,22 +42,20 @@ then visit http://localhost:8000.
 
 ## Still to add
 
-Search `public/index.html` for `TODO` and `Coming soon`.
-
-- **Contact details:** email and LinkedIn in the *Get in touch* section.
 - **Photos:** replace the two files below with higher-resolution versions, keeping the
   same file names. Update the `width`/`height` attributes on the `<img>` tags if the
   proportions change.
   - `public/assets/img/faiza-portrait.jpg`: hero portrait, portrait orientation, at least 1200 × 1500 px.
   - `public/assets/img/faiza-thinking.jpg`: shown as a circle in the quote section, at least 600 × 600 px.
 - **Share image:** `public/assets/img/og-image.jpg` (1200 × 630) is what LinkedIn and WhatsApp
-  show when the link is shared. Regenerate it once the new portrait arrives.
+  show when the link is shared. It shows the domain in a tag on the photo. Regenerate it
+  once the new portrait arrives.
 - **Draft copy for Faiza to review:** the *Ask yourself* questions on the four
   framework cards, the *Work with me* descriptions (Mentoring, Speaking,
   Workshops) and the three photo notes in the hero. Everything else is her own
   wording from the Blueprint to B.O.L.D PDF.
 
-## Going live on faizamgua.com (Cloudflare)
+## Going live on blueprinttobold.com (Cloudflare)
 
 The site deploys as a Cloudflare Worker that serves the `public/` folder.
 There is no build step.
@@ -65,15 +63,19 @@ There is no build step.
 1. In the Cloudflare dashboard go to **Workers & Pages → Create → Import a repository**
    and pick `inTheAM/BlueprintToBold`.
 2. Settings:
-   - **Project / Worker name:** `faizamgua` (must match `name` in `wrangler.jsonc`)
+   - **Project / Worker name:** `faizamgua` (must match `name` in `wrangler.jsonc`; it's only
+     an internal name and doesn't need to match the domain)
    - **Build command:** leave empty
    - **Deploy command:** `npx wrangler deploy`
    - **Root directory:** leave as `/`
    - **Production branch:** `main`
 3. Deploy. Every push to `main` redeploys the site.
 4. Once the domain is on Cloudflare, open the Worker's **Settings → Domains & Routes**,
-   add a **Custom domain** `faizamgua.com` (and `www.faizamgua.com` if wanted).
+   add a **Custom domain** `blueprinttobold.com` (and `www.blueprinttobold.com` if wanted).
    Cloudflare creates the DNS records itself.
+5. If faizamgua.com is also registered, point it at the site with a Cloudflare
+   **Redirect Rule** (301 to `https://blueprinttobold.com`) so there is one address
+   search engines index.
 
 To deploy from your own computer instead: `npx wrangler login`, then `npx wrangler deploy`.
 

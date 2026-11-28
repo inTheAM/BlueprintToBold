@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Blueprint to B.O.L.D™ · faizamgua.com
+   Blueprint to B.O.L.D™ · blueprinttobold.com
 
    The site has two lenses, set on <html data-lens="...">:
      blueprint  cyanotype linework, thin type  (the plan, her architecture past)
@@ -1090,7 +1090,27 @@ html:not(.js) .shift-bold,
   text-transform: uppercase;
   color: var(--closing-muted);
 }
-.placeholder { font-family: var(--font-voice); font-style: italic; font-size: 1.1rem; color: var(--closing-muted); }
+.c-link {
+  justify-self: start;
+  font-size: 1.1rem;
+  color: var(--closing-fg);
+  overflow-wrap: anywhere;
+  text-decoration-line: underline;
+  text-decoration-color: var(--closing-muted);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+  transition: text-decoration-color var(--t) ease, text-decoration-thickness .2s ease;
+}
+.c-link:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
 @media (max-width: 820px) { .contact-grid { grid-template-columns: 1fr; } }
 @media (max-width: 480px) { .contact-list li { grid-template-columns: 1fr; } }
 

@@ -1,6 +1,6 @@
 # Concept: From blueprint to bold
 
-This folder records the concept board for faizamgua.com: the design direction that was
+This folder records the concept board for blueprinttobold.com: the design direction that was
 proposed and agreed before the site was built.
 
 | | |
@@ -35,5 +35,6 @@ The board has six sheets. Each one has its own page here.
 | A-04 | [Signature details](05-signature-details.md) | Four things a visitor should remember the site by |
 | A-05 | [Pages and build](06-pages-and-build.md) | What launches, what comes next, and how it was to be built |
 | | [From concept to build](07-from-concept-to-build.md) | Decisions made after review, and where the built site departs from the board |
+| | [Next pages](08-next-pages.md) | What the PDF gives the Framework, Learn Out Loud and Work with me pages, and what's still needed |
 
 Screenshots of each sheet are in [`images/`](images/).

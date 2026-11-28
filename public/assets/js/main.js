@@ -1,4 +1,4 @@
-/* Blueprint to B.O.L.D™ · faizamgua.com
+/* Blueprint to B.O.L.D™ · blueprinttobold.com
    1. The lens: blueprint above the "Just shift the lens" quote, bold below it.
    2. The lens shift scene: an aperture that opens as the visitor scrolls.
    3. The story line that draws itself through the chapters.
@@ -232,7 +232,7 @@
       'D · Design Your Next Move: In the next 7 days: ' + (v.step || blank) + '.',
       '',
       'You don’t need a perfect plan, just a bold one.',
-      'Blueprint to B.O.L.D™ by Faiza Mgua · faizamgua.com'
+      'Blueprint to B.O.L.D™ by Faiza Mgua · blueprinttobold.com'
     ].join('\n');
   }
 

@@ -7,15 +7,21 @@ review and where the built site (in [`public/`](../../public/)) departs from the
 
 - **Purpose.** The site serves both Faiza's personal brand and bookings for mentoring,
   speaking and workshops.
-- **Domain.** The site lives at **faizamgua.com**, not the `blueprinttobold.com` shown in
-  the mock-up.
+- **Domain.** The site lives at **blueprinttobold.com**, the domain shown in the mock-up.
+  (faizamgua.com was the working plan until blueprinttobold.com was bought.)
 - **Photos.** The build uses the two photos from the PDF for now. Higher-resolution
   photos will replace them later.
-- **Contact details.** Faiza will provide them. Until then the contact rows read
-  *Coming soon*.
+- **Contact details.** Email [faiza.mgua@outlook.com](mailto:faiza.mgua@outlook.com) and
+  LinkedIn [linkedin.com/in/faizamgua](https://www.linkedin.com/in/faizamgua), in the
+  *Get in touch* section.
 - **The lens shift.** The *Shift the lens* idea was kept, but the menu-bar switch alone
   was easy to miss. Instead, her line *"You don't have to burn it all down. Just shift the
   lens."* became the moment the shift happens, so every visitor sees it by scrolling.
+- **The lens shift is for the landing page only.** It is the home page's signature
+  moment. Every other page is in the Bold lens from the start: drafting paper with the
+  faint ink grid behind it, and the rest of the palette (ink, blue, green, the pale
+  `paper-2`) for bands, rooms and highlights. Other pages have no Blueprint opening, no
+  pinned quote and no scroll-driven shift.
 
 ## Where the site differs from the board
 
@@ -63,12 +69,14 @@ from past to present.
 
 ## Still open
 
-- Contact details (email and LinkedIn)
 - Higher-resolution photos, then a new share image
 - Faiza's review of the draft copy: the *Ask yourself* questions, the *Work with me*
-  descriptions and the three photo notes in the hero
-- The *Next* pages from the board: a page per framework move, Learn Out Loud, and booking
+  descriptions and the three photo notes in the hero. The drafts stand for now; more
+  from Faiza is to follow.
+- The *Next* pages from the board: a page per framework move, Learn Out Loud, and
+  booking. See [Next pages](08-next-pages.md) for what the PDF already gives them and
+  what's still needed from Faiza.
 
 ---
 
-Previous: [A-05 · Pages and build](06-pages-and-build.md) · Back to the [concept index](README.md)
+Previous: [A-05 · Pages and build](06-pages-and-build.md) · Next: [Next pages](08-next-pages.md)
