@@ -1,7 +1,7 @@
 // Cloudflare Workers config: serves the static site in ./public.
 // "name" must match the Worker's name in the Cloudflare dashboard.
 {
-  "name": "faizamgua",
+  "name": "blueprint-to-bold",
   "compatibility_date": "2026-11-01",
   "assets": {
     "directory": "./public"

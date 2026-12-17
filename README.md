@@ -68,7 +68,7 @@ There is no build step.
 1. In the Cloudflare dashboard go to **Workers & Pages → Create → Import a repository**
    and pick `inTheAM/BlueprintToBold`.
 2. Settings:
-   - **Project / Worker name:** `faizamgua` (must match `name` in `wrangler.jsonc`; it's only
+   - **Project / Worker name:** `blueprint-to-bold` (must match `name` in `wrangler.jsonc`; it's only
      an internal name and doesn't need to match the domain)
    - **Build command:** leave empty
    - **Deploy command:** `npx wrangler deploy`
@@ -83,6 +83,12 @@ There is no build step.
    search engines index.
 
 To deploy from your own computer instead: `npx wrangler login`, then `npx wrangler deploy`.
+
+If the Worker's **Settings → Builds** says the project is disconnected from your Git
+account, Cloudflare can no longer see the repo and pushes won't deploy. On GitHub, open
+**Settings → Applications → Installed GitHub Apps → Cloudflare Workers and Pages →
+Configure** and make sure `BlueprintToBold` is in its repository access (install the app
+if it's missing). Then use **Retry build** on the Worker, or push again.
 
 ## Accessibility
 
