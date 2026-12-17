@@ -1,7 +1,8 @@
 /* Blueprint to B.O.L.D™ · blueprinttobold.com
-   1. The lens: blueprint above the "Just shift the lens" quote, bold below it.
+   1. The lens: on the landing page, blueprint above the "Just shift the lens"
+      quote and bold below it. Every other page is bold only.
    2. The lens shift scene: an aperture that opens as the visitor scrolls.
-   3. The story line that draws itself through the chapters.
+   3. The story line that draws itself through the chapters (story page).
    4. Mobile menu.
    5. "Your next move" blueprint card. Nothing typed here leaves the device. */
 (function () {
@@ -40,6 +41,9 @@
   var chapters = document.getElementById('chapters');
   var shiftTop = 0, shiftRange = 1, threshold = 0, chTop = 0, chHeight = 1, vh = 0;
   var pointer = null, autoLens = null, ticking = false;
+  // The lens glides toward its target (the pointer, or the centre once the
+  // pointer leaves) instead of jumping there.
+  var lens = null, gliding = false, lastGlide = 0;
 
   function measure() {
     var y = window.scrollY || window.pageYOffset;
@@ -80,9 +84,9 @@
       var open = easeInOut(clamp(p / .78, 0, 1));
       var w = stage.clientWidth, h = stage.clientHeight;
       var cx = w / 2, cy = h / 2;
-      if (pointer) {
-        cx = pointer.x + (cx - pointer.x) * open;
-        cy = pointer.y + (cy - pointer.y) * open;
+      if (lens) {
+        cx = lens.x + (cx - lens.x) * open;
+        cy = lens.y + (cy - lens.y) * open;
       }
       var full = Math.sqrt(Math.pow(Math.max(cx, w - cx), 2) + Math.pow(Math.max(cy, h - cy), 2)) + 4;
       var r0 = Math.max(60, Math.min(w, h) * .14);
@@ -112,14 +116,42 @@
     });
   }
 
-  // On a desktop, the lens follows the pointer until it opens fully.
+  // On a desktop, the lens follows the pointer until it opens fully, and
+  // eases back to the centre when the pointer leaves.
+  function glide(now) {
+    var dt = lastGlide ? Math.min(64, now - lastGlide) : 16;
+    lastGlide = now;
+    var tx = pointer ? pointer.x : stage.clientWidth / 2;
+    var ty = pointer ? pointer.y : stage.clientHeight / 2;
+    if (!lens) lens = { x: tx, y: ty };
+    var k = 1 - Math.exp(-dt / (pointer ? 70 : 140));
+    lens.x += (tx - lens.x) * k;
+    lens.y += (ty - lens.y) * k;
+    var done = Math.abs(tx - lens.x) < .5 && Math.abs(ty - lens.y) < .5;
+    if (done) {
+      lens.x = tx; lens.y = ty;
+      if (!pointer) lens = null;
+      gliding = false;
+      lastGlide = 0;
+    } else {
+      window.requestAnimationFrame(glide);
+    }
+    update();
+  }
+  function startGlide() {
+    if (!gliding) { gliding = true; window.requestAnimationFrame(glide); }
+  }
   if (stage && window.matchMedia && window.matchMedia('(pointer: fine)').matches) {
     stage.addEventListener('pointermove', function (e) {
       var b = stage.getBoundingClientRect();
       pointer = { x: e.clientX - b.left, y: e.clientY - b.top };
-      requestUpdate();
+      if (!lens) {
+        // Start the glide from wherever the lens is drawn now: the centre.
+        lens = { x: stage.clientWidth / 2, y: stage.clientHeight / 2 };
+      }
+      startGlide();
     });
-    stage.addEventListener('pointerleave', function () { pointer = null; requestUpdate(); });
+    stage.addEventListener('pointerleave', function () { pointer = null; startGlide(); });
   }
 
   measure();

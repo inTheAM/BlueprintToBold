@@ -8,12 +8,10 @@ already gives each one, so work can start now, and what only Faiza can supply.
 ## What's left in the PDF
 
 The PDF is three pages: the cover, the blue statement page, and a one-page essay with
-the green B.O.L.D panel and the second photo. The landing page already uses almost every
-line of it. The only lines not yet on the site are the spoken framing of the essay:
-
-- "I'm Faiza Mgua, and today I want to share a story about pivots."
-- "Let's start at the beginning."
-- "I leave you with this:"
+the green B.O.L.D panel and the second photo. The site already uses almost every
+line of it, between the landing page and the story page. The story page now also carries
+the essay's spoken framing ("I'm Faiza Mgua, and today I want to share a story about
+pivots." and "I leave you with this:"). Only "Let's start at the beginning." is unused.
 
 So the PDF has little new text left. What it still offers is **structure**:
 
@@ -59,8 +57,17 @@ three. The mapping below is a suggestion for Faiza to confirm.
 | **Learn Out Loud** | Embrace beginnerhood and grow visibly, not silently. | **The fear.** "I worried I didn't belong. I battled imposter syndrome. But I kept going, taking small steps. Learning. Reading. Applying." And: "Sometimes boldness doesn't feel like confidence – it feels like curiosity." | *(Her "still in it" quote fits here: "I'm sharing mine not just as advice but as someone in it.")* |
 | **Design Your Next Move** | Build with intention, even if imperfect, a future that reflects who you are now. Use strategy and creativity to step into your new direction. | **Today.** "It's analytical. It's creative. It's fast paced." And her close: "What's the move you've been afraid to make? … You don't have to burn it all down. Just shift the lens." | You don't need to have it all figured out to move forward. |
 
-**The question** on each page is the draft *Ask yourself* line already on the landing
-page, until Faiza replaces it.
+**The question** on each page starts as the draft *Ask yourself* line below (they were on
+the landing page until it was shortened), until Faiza replaces it:
+
+| Move | Draft *Ask yourself* question |
+| --- | --- |
+| Break the Frame | Which old definition of success are you still carrying? |
+| Own Your Story | Which part of your past have you been treating as a detour? |
+| Learn Out Loud | What are you learning right now that you could share? |
+| Design Your Next Move | What's one move you could design this month, even if it's imperfect? |
+
+Once the move pages exist, each room on the landing page links to its page.
 
 **The printable workbook** can start from what's already built: the four *Ask yourself*
 questions, one per page, and then the three *Your next move* questions (the move, the
@@ -110,7 +117,7 @@ enquiry or booking flow.
 - **Mentoring intake:** start the enquiry with her two closing questions, then what kind
   of help they want (mentoring, a talk, a workshop).
 - **Workshops:** the framework and the *Your next move* tool as the session plan, with
-  each participant leaving with their own blueprint (as on the landing page).
+  each participant leaving with their own blueprint (as on the next-move page).
 
 **Needed from Faiza:** formats and lengths (for example, a single session or a
 programme); prices, or "on enquiry"; where she can work (in person, online, which

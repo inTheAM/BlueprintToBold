@@ -35,22 +35,29 @@ review and where the built site (in [`public/`](../../public/)) departs from the
 
 ### Sections
 
-The board planned eight sections. The site has eleven, in an order that follows her story
-from past to present.
+The board planned eight sections on one page. The first build had eleven, and read as one
+headline after another, so the landing page was cut to six short sections. The full story
+and the reflection tool moved to pages of their own.
 
-| Built site | From the board |
+**Landing page** (`/`)
+
+| Section | From the board |
 | --- | --- |
-| 1. Hero | 01 Hero |
-| 2. Statement | 02 Statement |
-| 3. Story | 04 The Story, moved up so the past comes before the framework |
-| 4. Shift | New: the lens-shift quote |
-| 5. Today | New: her M&A work and *What architecture gave me* |
-| 6. Framework | 03 The B.O.L.D Framework, now with an *Ask yourself* question per move |
-| 7. Lessons | 05 Lessons |
-| 8. Still in it | 06 Still in it |
-| 9. Work with me | New: Mentoring, Speaking and Workshops, with *Start a conversation* (from *Next* on the board, brought forward for bookings) |
-| 10. Your next move | 07 Your next move |
-| 11. Get in touch | Part of 08 Footer |
+| 1. Hero | 01 Hero, with 02 Statement's line under the headline instead of a blue band |
+| 2. Story | 04 The Story as five one-line steps (the fifth is her work today), and 05 Lessons as one closing line, with a link to the full story |
+| 3. Shift | New: the lens-shift quote |
+| 4. Framework | 03 The B.O.L.D Framework |
+| 5. Work with me | New: opens on 06 Still in it's quote and photo, then Mentoring, Speaking and Workshops, with *Start a conversation* (from *Next* on the board, brought forward for bookings) and a link to the next-move tool |
+| 6. Get in touch | Part of 08 Footer |
+
+Only the hero headline and the lens quote are set at display size; section titles are
+smaller, so the page reads as a page.
+
+**The story** (`/story/`): her full essay from the PDF in five chapters, *What architecture
+gave me*, the three lessons, and her closing questions, with links to the next-move tool
+and *Work with me*.
+
+**Your next move** (`/next-move/`): 07 Your next move, as its own page.
 
 ### Other changes
 

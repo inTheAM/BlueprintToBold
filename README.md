@@ -16,7 +16,9 @@ lets visitors flip between the two views at any time.
 
 ```
 public/                   everything that gets published
-  index.html              the whole page (one page, eleven sections)
+  index.html              the landing page (six sections, with the lens shift)
+  story/index.html        the full story
+  next-move/index.html    the "Your next move" tool
   assets/css/styles.css   colors, type and layout; both lenses are defined at the top
   assets/js/main.js       lens shift, story line, mobile menu, "Your next move" card
   assets/img/             photos, favicon, share image
@@ -50,10 +52,13 @@ then visit http://localhost:8000.
 - **Share image:** `public/assets/img/og-image.jpg` (1200 × 630) is what LinkedIn and WhatsApp
   show when the link is shared. It shows the domain in a tag on the photo. Regenerate it
   once the new portrait arrives.
-- **Draft copy for Faiza to review:** the *Ask yourself* questions on the four
-  framework cards, the *Work with me* descriptions (Mentoring, Speaking,
-  Workshops) and the three photo notes in the hero. Everything else is her own
-  wording from the Blueprint to B.O.L.D PDF.
+- **Draft copy for Faiza to review:** the *Work with me* descriptions (Mentoring,
+  Speaking, Workshops), the three photo notes in the hero, and the *Ask yourself*
+  questions for the framework move pages (listed in `docs/concept/08-next-pages.md`).
+  Everything else is her own wording from the Blueprint to B.O.L.D PDF.
+
+The header, contact section and footer are copied into each page. When one changes,
+change it in all three.
 
 ## Going live on blueprinttobold.com (Cloudflare)
 
